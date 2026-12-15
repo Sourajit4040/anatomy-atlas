@@ -1,0 +1,3754 @@
+{
+  "source": "NIH 3D Human Reference Atlas",
+  "license": "CC BY 4.0",
+  "registration": {
+    "heart": {
+      "translationMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "anchor": "aortic valve to ascending aorta",
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "lung": {
+      "translationMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "anchor": "lung hila to pulmonary arteries",
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "liver": {
+      "translationMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "anchor": "porta hepatis to hepatic portal vein",
+      "rotationDegrees": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1
+    }
+  },
+  "parts": [
+    {
+      "id": "hra-heart-vh-m-heart-left-ventricle",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Left Ventricle",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.042720824712887406,
+        0.3743005877733231,
+        0.13146598326042294
+      ],
+      "bounds": [
+        [
+          0.004538715351372957,
+          0.33589458823204044,
+          0.08516347888857126
+        ],
+        [
+          0.08090293407440186,
+          0.41270658731460574,
+          0.17776848763227462
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-heart-right-ventricle",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Right Ventricle",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.01766073238104582,
+        0.38220833599567416,
+        0.14751666333526373
+      ],
+      "bounds": [
+        [
+          -0.023898741230368614,
+          0.3333711659908295,
+          0.1148448085039854
+        ],
+        [
+          0.05922020599246025,
+          0.43104550600051883,
+          0.18018851816654205
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-interventricular-septum",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Interventricular Septum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.032577320002019405,
+        0.3732549285888672,
+        0.14013491678982973
+      ],
+      "bounds": [
+        [
+          0.006640857085585594,
+          0.3370136058330536,
+          0.10675344444811344
+        ],
+        [
+          0.05851378291845322,
+          0.4094962513446808,
+          0.17351638913154602
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-left-cardiac-atrium",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Left Atrium",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.004368528723716736,
+        0.40263429641723636,
+        0.09845910375937819
+      ],
+      "bounds": [
+        [
+          -0.03211240842938423,
+          0.36655649900436404,
+          0.0749732806906104
+        ],
+        [
+          0.0408494658768177,
+          0.4387120938301087,
+          0.12194492682814598
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-right-cardiac-atrium",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Right Atrium",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        -0.017376608680933714,
+        0.3909069782495499,
+        0.12437812195625156
+      ],
+      "bounds": [
+        [
+          -0.043448250740766525,
+          0.34300756812095645,
+          0.09297307851724326
+        ],
+        [
+          0.008695033378899097,
+          0.43880638837814334,
+          0.15578316539525985
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-aortic-valve",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Aortic Valve",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.006816074019297957,
+        0.4092214143276215,
+        0.11863834705203771
+      ],
+      "bounds": [
+        [
+          -0.005520916078239679,
+          0.3965161776542664,
+          0.1079098155349493
+        ],
+        [
+          0.019153064116835594,
+          0.4219266510009766,
+          0.12936687856912613
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-mitral-valve",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Mitral Valve",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.022672777296975255,
+        0.3870716577768326,
+        0.10168901612982154
+      ],
+      "bounds": [
+        [
+          0.004374286625534296,
+          0.3665289914608002,
+          0.08646079074591398
+        ],
+        [
+          0.040971267968416214,
+          0.407614324092865,
+          0.11691724151372909
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-pulmonary-valve",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Pulmonary Valve",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.01722372812218964,
+        0.41849570333957675,
+        0.1322804970294237
+      ],
+      "bounds": [
+        [
+          0.004365161526948214,
+          0.4063852465152741,
+          0.12076935932040214
+        ],
+        [
+          0.03008229471743107,
+          0.4306061601638794,
+          0.14379163473844528
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-tricuspid-valve",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Tricuspid Valve",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        -0.005493632983416319,
+        0.3699423408508301,
+        0.13568749759346246
+      ],
+      "bounds": [
+        [
+          -0.024357585236430168,
+          0.3468461072444916,
+          0.11688704617321491
+        ],
+        [
+          0.01337031926959753,
+          0.3930385744571686,
+          0.15448794901371002
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-papillary-muscle-of-heart-anterior",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Papillary Muscle of Heart Anterior",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.018955936189740896,
+        0.3630119001865387,
+        0.16713988795876503
+      ],
+      "bounds": [
+        [
+          0.007330066524446011,
+          0.35579350948333743,
+          0.15894857436418533
+        ],
+        [
+          0.030581805855035782,
+          0.37023029088974,
+          0.17533120155334472
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-papillary-muscle-of-heart-anterolateral",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Papillary Muscle of Heart Anterolateral",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.04547319374978542,
+        0.3793296402692795,
+        0.13192503727972507
+      ],
+      "bounds": [
+        [
+          0.03084978088736534,
+          0.3650367891788483,
+          0.11344626933336258
+        ],
+        [
+          0.060096606612205505,
+          0.3936224913597107,
+          0.15040380522608757
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-papillary-muscle-of-heart-medial",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Papillary Muscle of Heart Medial",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.024404941126704216,
+        0.353977028131485,
+        0.14455966480076313
+      ],
+      "bounds": [
+        [
+          0.0212490726262331,
+          0.3509133791923523,
+          0.14031197518110275
+        ],
+        [
+          0.02756080962717533,
+          0.3570406770706177,
+          0.1488073544204235
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-papillary-muscle-of-heart-posterior",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Papillary Muscle of Heart Posterior",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.012576236855238676,
+        0.3441416507959366,
+        0.14874232575297355
+      ],
+      "bounds": [
+        [
+          0.008377033285796642,
+          0.3414161837100983,
+          0.14532105267047882
+        ],
+        [
+          0.01677544042468071,
+          0.34686711788177493,
+          0.1521635988354683
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-heart-vh-m-papillary-muscle-of-heart-posteromedial",
+      "fmaId": "",
+      "sourceId": "3DPX-021000",
+      "source": "NIH 3D HRA",
+      "name": "Papillary Muscle of Heart Posteromedial",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#a9585f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.09
+      ],
+      "registrationAnchor": "aortic valve to ascending aorta",
+      "center": [
+        0.04545247182250023,
+        0.36826113224029544,
+        0.13191694781184196
+      ],
+      "bounds": [
+        [
+          0.03183784708380699,
+          0.3619727230072022,
+          0.11508449926972389
+        ],
+        [
+          0.059067096561193466,
+          0.3745495414733887,
+          0.14874939635396003
+        ]
+      ],
+      "alias": "heart",
+      "tags": [
+        "organs",
+        "heart"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-hilum-l",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Lung Hilum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.047444382682442665,
+        0.4146096295118332,
+        0.08319828480482103
+      ],
+      "bounds": [
+        [
+          0.03307550773024559,
+          0.3929376041889191,
+          0.06015579223632814
+        ],
+        [
+          0.06181325763463974,
+          0.43628165483474735,
+          0.10624077737331392
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-hilum-lower-l",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Lung Hilum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.04663575068116188,
+        0.410034898519516,
+        0.07604796633124353
+      ],
+      "bounds": [
+        [
+          0.03307550773024559,
+          0.39293769359588626,
+          0.06015579223632814
+        ],
+        [
+          0.06019599363207817,
+          0.4271321034431458,
+          0.09194014042615892
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-anterior-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Anterior Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.08440334536135197,
+        0.35889608025550845,
+        0.08977590695023538
+      ],
+      "bounds": [
+        [
+          0.04864450916647911,
+          0.3127003645896912,
+          0.04429822981357576
+        ],
+        [
+          0.12016218155622482,
+          0.4050917959213257,
+          0.135253584086895
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-lateral-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Lateral Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.0901285856962204,
+        0.3489498829841614,
+        0.049544302821159375
+      ],
+      "bounds": [
+        [
+          0.05965135991573334,
+          0.30040717482566837,
+          0.020376501679420483
+        ],
+        [
+          0.12060581147670746,
+          0.39749259114265445,
+          0.07871210396289827
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-medial-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Medial Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.07554813660681248,
+        0.37234785020351413,
+        0.09638662084937097
+      ],
+      "bounds": [
+        [
+          0.03449374809861183,
+          0.3189342057704926,
+          0.057519657611846936
+        ],
+        [
+          0.11660252511501312,
+          0.4257614946365357,
+          0.135253584086895
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-posterior-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Posterior Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.06061794888228178,
+        0.34462190032005313,
+        0.045667117536067975
+      ],
+      "bounds": [
+        [
+          0.021810373291373253,
+          0.2770730590820313,
+          0.01357862174510957
+        ],
+        [
+          0.09942552447319031,
+          0.412170741558075,
+          0.07775561332702638
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-superior-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Superior Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.061462569516152143,
+        0.4205543583631516,
+        0.04211728841066362
+      ],
+      "bounds": [
+        [
+          0.01496154721826315,
+          0.38261551022529605,
+          0.0166995805501938
+        ],
+        [
+          0.10796359181404114,
+          0.4584932065010071,
+          0.06753499627113344
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-hilum-upper-l",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Lung Hilum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.04768616706132889,
+        0.4189019685983658,
+        0.08472186520695688
+      ],
+      "bounds": [
+        [
+          0.033559080213308334,
+          0.4015222823619843,
+          0.06320295304059984
+        ],
+        [
+          0.06181325390934944,
+          0.43628165483474735,
+          0.10624077737331392
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-anterior-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Anterior Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.0653247288428247,
+        0.4335405713319779,
+        0.0985297514870763
+      ],
+      "bounds": [
+        [
+          0.012429664842784405,
+          0.38697076201438907,
+          0.047994835376739514
+        ],
+        [
+          0.11821979284286499,
+          0.4801103806495667,
+          0.14906466759741308
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-apical-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Apical Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.05813620798289776,
+        0.46748441815376285,
+        0.08922491230070592
+      ],
+      "bounds": [
+        [
+          0.009887788444757462,
+          0.4348595476150513,
+          0.06162370562553407
+        ],
+        [
+          0.10638462752103806,
+          0.5001092886924744,
+          0.11682611897587777
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-posterior-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Posterior Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.05865966295823455,
+        0.46057343840599063,
+        0.05931557908654214
+      ],
+      "bounds": [
+        [
+          0.010408873669803143,
+          0.42531392335891727,
+          0.03081114411354066
+        ],
+        [
+          0.10691045224666595,
+          0.495832953453064,
+          0.08782001405954362
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-lingula-inferior-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Lingula Inferior Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.07561707310378551,
+        0.3774765914678574,
+        0.12613956695888193
+      ],
+      "bounds": [
+        [
+          0.03150172159075737,
+          0.3470347857475281,
+          0.08609561443328859
+        ],
+        [
+          0.11973242461681366,
+          0.4079183971881867,
+          0.16618351948447527
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-lingula-superior-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Lingula Superior Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.06608104472979903,
+        0.4099901056289673,
+        0.12090565457940103
+      ],
+      "bounds": [
+        [
+          0.012429664842784405,
+          0.37364814043045047,
+          0.07634381771087648
+        ],
+        [
+          0.11973242461681366,
+          0.44633207082748416,
+          0.16546749144792558
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-hilum-r",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lung Hilum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.04766460694372654,
+        0.4005519336462021,
+        0.0831582658737898
+      ],
+      "bounds": [
+        [
+          -0.07797176390886307,
+          0.35465997815132144,
+          0.05490600883960725
+        ],
+        [
+          -0.01735744997859001,
+          0.4464438891410828,
+          0.11141052290797235
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-hilum-lower-r",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lung Hilum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.041023747995495796,
+        0.4005519634485245,
+        0.07580467879772188
+      ],
+      "bounds": [
+        [
+          -0.06469004601240158,
+          0.35465997815132144,
+          0.05490600883960725
+        ],
+        [
+          -0.01735744997859001,
+          0.44644394874572757,
+          0.0967033487558365
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-anterior-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Anterior Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.08522232808172703,
+        0.35042935967445377,
+        0.10493158463388683
+      ],
+      "bounds": [
+        [
+          -0.13028433918952942,
+          0.29583293557167056,
+          0.0577861648797989
+        ],
+        [
+          -0.04016031697392464,
+          0.40502578377723697,
+          0.15207700438797475
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-lateral-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lateral Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.08093625865876675,
+        0.3508870786428452,
+        0.06438952505588533
+      ],
+      "bounds": [
+        [
+          -0.13052892684936523,
+          0.30987739920616153,
+          0.03517576873302461
+        ],
+        [
+          -0.03134359046816826,
+          0.39189675807952884,
+          0.09360328137874604
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-medial-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Medial Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.02820205083116889,
+        0.3428982681035996,
+        0.09230515368282796
+      ],
+      "bounds": [
+        [
+          -0.042181823402643204,
+          0.31108692646026614,
+          0.06534740895032884
+        ],
+        [
+          -0.014222278259694576,
+          0.374709609746933,
+          0.11926289841532708
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-posterior-basal-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Posterior Basal Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06664817733690143,
+        0.3379068559408188,
+        0.04255334854125978
+      ],
+      "bounds": [
+        [
+          -0.11907407641410828,
+          0.29187101483345035,
+          0.014934538006782544
+        ],
+        [
+          -0.014222278259694576,
+          0.3839426970481873,
+          0.07017215907573701
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-superior-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Superior Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06900948286056519,
+        0.42148810982704166,
+        0.048217611461877835
+      ],
+      "bounds": [
+        [
+          -0.11993290483951569,
+          0.3694340324401856,
+          0.017286954522132886
+        ],
+        [
+          -0.018086060881614685,
+          0.47354218721389774,
+          0.07914826840162278
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-hilum-middle-r",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lung Hilum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.054214753210544586,
+        0.38806482017040256,
+        0.0902724937349558
+      ],
+      "bounds": [
+        [
+          -0.07797177135944366,
+          0.3684695398807526,
+          0.06951547980308534
+        ],
+        [
+          -0.030457735061645508,
+          0.4076601004600525,
+          0.11102950766682626
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-lateral-bronchopulmonary-segmennt",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lateral Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.09102082625031471,
+        0.35968056678771976,
+        0.11285880541428925
+      ],
+      "bounds": [
+        [
+          -0.12609374523162842,
+          0.311701033115387,
+          0.06748498797416688
+        ],
+        [
+          -0.05594790726900101,
+          0.4076601004600525,
+          0.15823262285441161
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-medial-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Medial Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06474063079804182,
+        0.3449193871021271,
+        0.1257578202802688
+      ],
+      "bounds": [
+        [
+          -0.10117265582084656,
+          0.2973904347419739,
+          0.08698692739009858
+        ],
+        [
+          -0.028308605775237083,
+          0.3924483394622803,
+          0.16452871317043902
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-hilum-upper-r",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lung Hilum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.05036257021129131,
+        0.41264483690261844,
+        0.08756962053477765
+      ],
+      "bounds": [
+        [
+          -0.06809215992689133,
+          0.3833794927597046,
+          0.06372871816158296
+        ],
+        [
+          -0.0326329804956913,
+          0.44191018104553226,
+          0.11141052290797235
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-anterior-bronchopulmonary-segm",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Anterior Bronchopulmonary Segm",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06282781274057925,
+        0.4103679245710373,
+        0.12499655813910068
+      ],
+      "bounds": [
+        [
+          -0.12638121843338013,
+          0.3570641314983368,
+          0.08436712443828584
+        ],
+        [
+          0.000725592952221632,
+          0.4636717176437378,
+          0.16562599183991553
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-apical-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Apical Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06159618217498064,
+        0.46615982413291934,
+        0.0920836814492941
+      ],
+      "bounds": [
+        [
+          -0.10352054238319397,
+          0.4349542593955994,
+          0.054472675621509564
+        ],
+        [
+          -0.01967182196676731,
+          0.4973653888702393,
+          0.12969468727707864
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-posterior-bronchopulmonary-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Posterior Bronchopulmonary Segment",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.07682565320283175,
+        0.4331666117906571,
+        0.07089669823646547
+      ],
+      "bounds": [
+        [
+          -0.12638121843338013,
+          0.38743514180183414,
+          0.03865438520908357
+        ],
+        [
+          -0.027270087972283363,
+          0.47889808177948,
+          0.10313901126384736
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-cartilage-of-lobar-bronchus-l",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Cartilage of Lobar Bronchus L",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.04707775637507439,
+        0.4025312548875809,
+        0.06973129332065583
+      ],
+      "bounds": [
+        [
+          0.03172704949975014,
+          0.37013799309730533,
+          0.047490080893039716
+        ],
+        [
+          0.062428463250398636,
+          0.4349245166778565,
+          0.09197250574827195
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-cartilage-of-tertiary-bronchus-l",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Cartilage of Tertiary Bronchus L",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.06650911830365658,
+        0.4027318394184113,
+        0.09089900840073825
+      ],
+      "bounds": [
+        [
+          0.03594781085848808,
+          0.338423821926117,
+          0.03408752202987672
+        ],
+        [
+          0.09707042574882507,
+          0.4670398569107056,
+          0.14771049477159978
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-inferior-lobar-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Inferior Lobar Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.047917697578668594,
+        0.39006907105445865,
+        0.06103718101978303
+      ],
+      "bounds": [
+        [
+          0.03168327361345291,
+          0.3671948647499085,
+          0.04799125909805299
+        ],
+        [
+          0.06415212154388428,
+          0.4129432773590088,
+          0.07408310294151307
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-superior-lobar-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Superior Lobar Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.04879683442413807,
+        0.4193198120594025,
+        0.08276143863797189
+      ],
+      "bounds": [
+        [
+          0.03834778815507889,
+          0.4019605851173401,
+          0.07334159880876542
+        ],
+        [
+          0.05924588069319725,
+          0.4366790390014649,
+          0.09218127846717836
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-anterior-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Anterior Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.07295546121895313,
+        0.36880773663520816,
+        0.0583228898048401
+      ],
+      "bounds": [
+        [
+          0.060768213123083115,
+          0.3581316208839417,
+          0.05227672874927522
+        ],
+        [
+          0.08514270931482315,
+          0.37948385238647464,
+          0.06436905086040498
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-anterior-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Anterior Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.04879057966172695,
+        0.43918416261672977,
+        0.1078348644822836
+      ],
+      "bounds": [
+        [
+          0.03561701625585556,
+          0.42956945657730106,
+          0.0836967957019806
+        ],
+        [
+          0.06196414306759834,
+          0.4487988686561585,
+          0.1319729332625866
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-apical-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Apical Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.04532592184841633,
+        0.44556227684021,
+        0.0776545685529709
+      ],
+      "bounds": [
+        [
+          0.035433296114206314,
+          0.4329247808456421,
+          0.06663717150688173
+        ],
+        [
+          0.05521854758262634,
+          0.45819977283477786,
+          0.08867196559906007
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-lateral-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Lateral Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.07013218477368355,
+        0.3539802467823029,
+        0.05406752794981004
+      ],
+      "bounds": [
+        [
+          0.054956965148448944,
+          0.33721843719482425,
+          0.046957111060619366
+        ],
+        [
+          0.08530740439891815,
+          0.3707420563697815,
+          0.061177944839000714
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-lingula-inferior-bronchi",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Lingula Inferior Bronchi",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.07720582745969296,
+        0.39365490138530734,
+        0.09460310645401479
+      ],
+      "bounds": [
+        [
+          0.05478694662451744,
+          0.37912637352943424,
+          0.07220771729946138
+        ],
+        [
+          0.09962470829486847,
+          0.40818342924118045,
+          0.1169984956085682
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-lingula-superior-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Lingula Superior Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.06494143605232239,
+        0.41700743496418,
+        0.11299323484301568
+      ],
+      "bounds": [
+        [
+          0.04280218482017517,
+          0.4072840249538422,
+          0.0785030034184456
+        ],
+        [
+          0.0870806872844696,
+          0.42673084497451785,
+          0.14748346626758577
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-medial-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Medial Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.07147752493619919,
+        0.3824649637937546,
+        0.07033586323261262
+      ],
+      "bounds": [
+        [
+          0.05809339880943298,
+          0.3755614495277405,
+          0.06505276829004289
+        ],
+        [
+          0.0848616510629654,
+          0.3893684780597687,
+          0.07561895817518235
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-posterior-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Posterior Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.05478219874203205,
+        0.3613301700353623,
+        0.04487324327230455
+      ],
+      "bounds": [
+        [
+          0.04236235097050667,
+          0.33795348167419437,
+          0.03412562429904939
+        ],
+        [
+          0.06720204651355743,
+          0.3847068583965302,
+          0.055620862245559705
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-posterior-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Posterior Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.06216500326991081,
+        0.44662949800491336,
+        0.07097577869892122
+      ],
+      "bounds": [
+        [
+          0.04528168588876724,
+          0.42616066694259647,
+          0.06027123898267747
+        ],
+        [
+          0.07904832065105438,
+          0.46709832906723026,
+          0.08168031841516496
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-left-superior-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Left Superior Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        0.05420609004795551,
+        0.41014111399650577,
+        0.049843302071094525
+      ],
+      "bounds": [
+        [
+          0.03866788372397423,
+          0.3971425032615662,
+          0.04020711600780488
+        ],
+        [
+          0.0697442963719368,
+          0.42313972473144534,
+          0.05947948813438417
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-inferior-lobar-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Inferior Lobar Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.051515212282538414,
+        0.37842980384826663,
+        0.06772987365722657
+      ],
+      "bounds": [
+        [
+          -0.06765121966600418,
+          0.3560728764533997,
+          0.050354329943656934
+        ],
+        [
+          -0.03537920489907265,
+          0.4007867312431336,
+          0.08510541737079622
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-middle-lobar-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Middle Lobar Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.04878748767077923,
+        0.38588886320590976,
+        0.08993331909179689
+      ],
+      "bounds": [
+        [
+          -0.05746886134147644,
+          0.3781503176689148,
+          0.07955623239278795
+        ],
+        [
+          -0.040106114000082016,
+          0.3936274087429047,
+          0.10031040579080583
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-superior-lobar-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Superior Lobar Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.04921485856175423,
+        0.4199335908889771,
+        0.08567428782582284
+      ],
+      "bounds": [
+        [
+          -0.05991298705339432,
+          0.4105722045898438,
+          0.07538443624973298
+        ],
+        [
+          -0.038516730070114136,
+          0.4292949771881104,
+          0.0959641394019127
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-cartilage-of-lobar-bronchus-r",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Cartilage of Lobar Bronchus R",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.05043419077992439,
+        0.3939883148670197,
+        0.07654180943965913
+      ],
+      "bounds": [
+        [
+          -0.06564361602067947,
+          0.3570177292823792,
+          0.0525172856450081
+        ],
+        [
+          -0.03522476553916931,
+          0.4309589004516602,
+          0.10056633323431016
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-cartilage-of-tertiary-bronchus-r",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Cartilage of Tertiary Bronchus R",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06876389309763908,
+        0.39860403895378116,
+        0.09233107052743436
+      ],
+      "bounds": [
+        [
+          -0.10196447372436523,
+          0.3381967878341675,
+          0.037216557264328015
+        ],
+        [
+          -0.03556331247091293,
+          0.4590112900733948,
+          0.1474455837905407
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-anterior-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Anterior Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.08036666177213192,
+        0.36499941706657413,
+        0.09044018954038621
+      ],
+      "bounds": [
+        [
+          -0.10355702042579651,
+          0.3538194036483765,
+          0.0712979343533516
+        ],
+        [
+          -0.05717630311846733,
+          0.37617943048477176,
+          0.10958244472742082
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-anterior-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Anterior Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.058444077149033546,
+        0.4018954521417618,
+        0.11953914266079665
+      ],
+      "bounds": [
+        [
+          -0.08080656826496124,
+          0.3841233289241791,
+          0.09133651673793794
+        ],
+        [
+          -0.03608158603310585,
+          0.4196675753593445,
+          0.14774176858365537
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-apical-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Apical Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06747920252382755,
+        0.43917858958244327,
+        0.10193042837083341
+      ],
+      "bounds": [
+        [
+          -0.08362416923046112,
+          0.4174713230133057,
+          0.07757982432842256
+        ],
+        [
+          -0.051334235817193985,
+          0.46088585615158084,
+          0.12628103241324426
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-lateral-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lateral Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.08209588751196861,
+        0.36009794831275943,
+        0.06315379038453103
+      ],
+      "bounds": [
+        [
+          -0.10138192027807236,
+          0.35116064906120303,
+          0.05370678573846818
+        ],
+        [
+          -0.06280985474586487,
+          0.3690352475643158,
+          0.07260079503059388
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-lateral-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Lateral Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06837876327335835,
+        0.3839463031291962,
+        0.09797748185694219
+      ],
+      "bounds": [
+        [
+          -0.08294948190450668,
+          0.37605643630027774,
+          0.08528415679931642
+        ],
+        [
+          -0.05380804464221001,
+          0.39183616995811466,
+          0.11067080691456796
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-medial-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Medial Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.045836614444851875,
+        0.3669743722677231,
+        0.0857174900174141
+      ],
+      "bounds": [
+        [
+          -0.059623848646879196,
+          0.35526016712188724,
+          0.07174833685159684
+        ],
+        [
+          -0.032049380242824554,
+          0.378688577413559,
+          0.09968664318323137
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-medial-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Medial Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.048911791294813156,
+        0.36978236198425296,
+        0.11663346186280252
+      ],
+      "bounds": [
+        [
+          -0.056315939873456955,
+          0.3555058872699738,
+          0.09753359675407411
+        ],
+        [
+          -0.04150764271616936,
+          0.38405883669853214,
+          0.13573332697153093
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-posterior-basal-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Posterior Basal Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06530038267374039,
+        0.34907189369201663,
+        0.04868520244956018
+      ],
+      "bounds": [
+        [
+          -0.07960357517004013,
+          0.3369462823867798,
+          0.03558912694454194
+        ],
+        [
+          -0.05099719017744064,
+          0.36119750499725345,
+          0.06178127795457841
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-posterior-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Posterior Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.06994123570621014,
+        0.42782056689262393,
+        0.07197160467505456
+      ],
+      "bounds": [
+        [
+          -0.09208492189645767,
+          0.41197833776474,
+          0.05530942052602769
+        ],
+        [
+          -0.0477975495159626,
+          0.44366279602050784,
+          0.08863378882408143
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-lung-vh-f-right-superior-bronchus",
+      "fmaId": "",
+      "sourceId": "3DPX-021008",
+      "source": "NIH 3D HRA",
+      "name": "Right Superior Bronchus",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#c77e78",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.09,
+        0.17
+      ],
+      "registrationAnchor": "lung hila to pulmonary arteries",
+      "center": [
+        -0.05867934785783291,
+        0.3948621338605881,
+        0.06556737244129182
+      ],
+      "bounds": [
+        [
+          -0.07410977780818939,
+          0.38576564550399783,
+          0.049861950874328625
+        ],
+        [
+          -0.043248917907476425,
+          0.4039586222171784,
+          0.08127279400825502
+        ]
+      ],
+      "alias": "lung",
+      "tags": [
+        "organs",
+        "lung",
+        "lungs"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-bare-area-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Bare Area of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.032899060752242804,
+        0.30634337484836577,
+        0.08798170708119868
+      ],
+      "bounds": [
+        [
+          -0.07697205245494843,
+          0.25653870224952696,
+          0.025153257548809052
+        ],
+        [
+          0.011173930950462818,
+          0.3561480474472046,
+          0.15081015661358832
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-colic-impression-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Colic Impression of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.08961943536996841,
+        0.24390567660331725,
+        0.14114745632046832
+      ],
+      "bounds": [
+        [
+          -0.1112988293170929,
+          0.20517094254493712,
+          0.10950916052330285
+        ],
+        [
+          -0.06794004142284393,
+          0.28264041066169737,
+          0.1727857521176338
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-caudate-lobe-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Caudate Lobe of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.01397393923252821,
+        0.31044414460659026,
+        0.10626893084496258
+      ],
+      "bounds": [
+        [
+          -0.04399412125349045,
+          0.25827993273735045,
+          0.07340569481253624
+        ],
+        [
+          0.01604624278843403,
+          0.36260835647583006,
+          0.13913216687738894
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-left-anterolateral-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Left Anterolateral Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        0.006433877162635326,
+        0.29264494597911833,
+        0.17605983804911374
+      ],
+      "bounds": [
+        [
+          -0.026168154552578926,
+          0.26795305132865904,
+          0.13478479407727717
+        ],
+        [
+          0.03903590887784958,
+          0.3173368406295776,
+          0.2173348820209503
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-left-posterolateral-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Left Posterolateral Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        0.017977045848965645,
+        0.3231116813421249,
+        0.16172096472233533
+      ],
+      "bounds": [
+        [
+          -0.021114349365234375,
+          0.2968728673458099,
+          0.11757402740418911
+        ],
+        [
+          0.057068441063165665,
+          0.3493504953384399,
+          0.20586790204048155
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-quadrate-lobe-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Quadrate Lobe of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.051285301335155964,
+        0.28814306676387785,
+        0.16800745356827973
+      ],
+      "bounds": [
+        [
+          -0.091797836124897,
+          0.27211652517318724,
+          0.12397303678095341
+        ],
+        [
+          -0.010772766545414925,
+          0.30416960835456847,
+          0.21204187035560607
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-left-inferomedial-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Left Inferomedial Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.057769136503338814,
+        0.29625788152217863,
+        0.19811593428254126
+      ],
+      "bounds": [
+        [
+          -0.0935908704996109,
+          0.27211652517318724,
+          0.18418999820947646
+        ],
+        [
+          -0.021947402507066727,
+          0.32039923787117003,
+          0.21204187035560607
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-left-superiomedial-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Left Superiomedial Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.047127678291872144,
+        0.34276421189308165,
+        0.1564181751012802
+      ],
+      "bounds": [
+        [
+          -0.09020864963531494,
+          0.3163339924812317,
+          0.11823412835597992
+        ],
+        [
+          -0.004046706948429346,
+          0.3691944313049316,
+          0.1946022218465805
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-right-anteroinferior-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Right Anteroinferior Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.08615077845752239,
+        0.2605978828668594,
+        0.14195875650271772
+      ],
+      "bounds": [
+        [
+          -0.13227854669094086,
+          0.2010941934585571,
+          0.09442649375647306
+        ],
+        [
+          -0.04002301022410393,
+          0.3201015722751617,
+          0.1894910192489624
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-right-anterosuperior-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Right Anterosuperior Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.08476178348064423,
+        0.3390515428781509,
+        0.13930962154641746
+      ],
+      "bounds": [
+        [
+          -0.12900520861148834,
+          0.30467344641685484,
+          0.09442924488335848
+        ],
+        [
+          -0.04051835834980011,
+          0.373429639339447,
+          0.18418999820947646
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-right-posteroinferior-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Right Posteroinferior Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.0801130086183548,
+        0.2542383801937103,
+        0.06435112109407783
+      ],
+      "bounds": [
+        [
+          -0.1316395103931427,
+          0.20380331397056578,
+          0.02583257168531418
+        ],
+        [
+          -0.028586506843566895,
+          0.30467344641685484,
+          0.10286967050284147
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-right-posterosuperior-segment",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Right Posterosuperior Segment of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.07685574982315302,
+        0.32069496631622313,
+        0.06575484191067517
+      ],
+      "bounds": [
+        [
+          -0.12873809039592743,
+          0.273319376707077,
+          0.025366008877754212
+        ],
+        [
+          -0.02497340925037861,
+          0.36807055592536925,
+          0.10614367494359613
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-diaphragmatic-surface",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Diaphragmatic Surface",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.028750885277986526,
+        0.27541677474975584,
+        0.12248006150126456
+      ],
+      "bounds": [
+        [
+          -0.11457083374261856,
+          0.20109380602836607,
+          0.02898169368505478
+        ],
+        [
+          0.05706906318664551,
+          0.3497397434711456,
+          0.21597842931747435
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-duodenal-impression-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Duodenal Impression of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.058934831991791725,
+        0.25598555624485014,
+        0.11187126267701387
+      ],
+      "bounds": [
+        [
+          -0.07550007104873657,
+          0.24514736056327818,
+          0.10373381398618221
+        ],
+        [
+          -0.04236959293484688,
+          0.2668237519264221,
+          0.12000871136784554
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-esophageal-impression-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Esophageal Impression of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        0.02456939546391368,
+        0.31906100928783415,
+        0.1324590052384883
+      ],
+      "bounds": [
+        [
+          0.00610326137393713,
+          0.2933692169189453,
+          0.11771641219034791
+        ],
+        [
+          0.04303552955389023,
+          0.344752801656723,
+          0.1472015982866287
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-gastric-impression-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Gastric Impression of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        0.021513098385185003,
+        0.3045591992139816,
+        0.17687008962035178
+      ],
+      "bounds": [
+        [
+          -0.005365137942135334,
+          0.27535112023353575,
+          0.1423895514011383
+        ],
+        [
+          0.04839133471250534,
+          0.3337672781944275,
+          0.21135062783956526
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-coronary-ligament-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Coronary Ligament of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.03247203957289457,
+        0.30425461947917937,
+        0.08363757155835627
+      ],
+      "bounds": [
+        [
+          -0.07906358689069748,
+          0.24847678661346434,
+          0.02042068600654602
+        ],
+        [
+          0.014119507744908333,
+          0.3600324523448944,
+          0.14685445711016654
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-falciform-ligament",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Falciform Ligament",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.016903828538488597,
+        0.30944727182388304,
+        0.18313330471515654
+      ],
+      "bounds": [
+        [
+          -0.032616112381219864,
+          0.2685486805438995,
+          0.14408915549516677
+        ],
+        [
+          -0.0011915446957573295,
+          0.35034586310386656,
+          0.22217745393514632
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-hepataduodenal-ligament",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Hepataduodenal Ligament",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.033925541618373245,
+        0.28324618756771086,
+        0.13495134726632385
+      ],
+      "bounds": [
+        [
+          -0.0669575035572052,
+          0.26618008136749266,
+          0.11384707213379443
+        ],
+        [
+          -0.0008935796795412898,
+          0.30031229376792906,
+          0.1560556223988533
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-ligamentum-venosum",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Ligamentum Venosum",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        0.006811672821640968,
+        0.31348211884498595,
+        0.1248749774089083
+      ],
+      "bounds": [
+        [
+          -0.006599603220820427,
+          0.28549532413482664,
+          0.11274827959947288
+        ],
+        [
+          0.020222948864102364,
+          0.34146891355514525,
+          0.13700167521834372
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-round-ligament-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Round Ligament of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.022542929742485285,
+        0.2814915758371353,
+        0.18741694152355193
+      ],
+      "bounds": [
+        [
+          -0.03296106308698654,
+          0.2638350260257721,
+          0.15265642911195754
+        ],
+        [
+          -0.012124796397984028,
+          0.2991481256484985,
+          0.22217745393514632
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-triangular-ligament-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Triangular Ligament of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        0.028090848587453365,
+        0.3414387834072113,
+        0.1194538959674537
+      ],
+      "bounds": [
+        [
+          0.010377680882811546,
+          0.33525229811668394,
+          0.11309822801500559
+        ],
+        [
+          0.045804016292095184,
+          0.34762526869773863,
+          0.12580956391990183
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-liver-capsule",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Liver Capsule",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.03758496046066284,
+        0.2872509342432022,
+        0.12135340332984923
+      ],
+      "bounds": [
+        [
+          -0.13326875865459442,
+          0.19997365593910216,
+          0.024401955902576447
+        ],
+        [
+          0.05809883773326874,
+          0.37452821254730223,
+          0.21830485075712203
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-porta-hepatis",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Porta Hepatis",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.03477039805147797,
+        0.2874871027469635,
+        0.13131784590892492
+      ],
+      "bounds": [
+        [
+          -0.06594423949718475,
+          0.26949097037315367,
+          0.11182553520426154
+        ],
+        [
+          -0.003596556605771184,
+          0.3054832351207733,
+          0.15081015661358832
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-renal-impression-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Renal Impression of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.07699203863739967,
+        0.23933389604091643,
+        0.07687338035553694
+      ],
+      "bounds": [
+        [
+          -0.10155130177736282,
+          0.21618221521377562,
+          0.053112846463918686
+        ],
+        [
+          -0.05243277549743652,
+          0.26248557686805724,
+          0.10063391424715519
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    },
+    {
+      "id": "hra-liver-vh-m-suprarenal-impression-of-liver",
+      "fmaId": "",
+      "sourceId": "3DPX-021007",
+      "source": "NIH 3D HRA",
+      "name": "Suprarenal Impression of Liver",
+      "layer": "organs",
+      "system": "Visceral",
+      "color": "#95664f",
+      "registrationOffsetMeters": [
+        0.0,
+        -0.08,
+        0.11
+      ],
+      "registrationAnchor": "porta hepatis to hepatic portal vein",
+      "center": [
+        -0.04615744575858116,
+        0.2612167429924011,
+        0.07594376675784588
+      ],
+      "bounds": [
+        [
+          -0.056261803954839706,
+          0.253890825510025,
+          0.05635315611958504
+        ],
+        [
+          -0.03605308756232262,
+          0.2685426604747772,
+          0.09553437739610672
+        ]
+      ],
+      "alias": "liver",
+      "tags": [
+        "organs",
+        "liver"
+      ]
+    }
+  ]
+}

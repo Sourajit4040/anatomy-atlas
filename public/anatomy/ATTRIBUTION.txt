@@ -1,0 +1,12 @@
+BodyParts3D v4.0
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+Source: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+License: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+
+This focused export uses the BodyParts3D adult male model. It includes the source dataset's available kidney, stomach, pancreas, spleen, gallbladder, adrenal, bladder, esophagus, trachea, tongue and intestine meshes, plus selected brain regions. Spinal and peripheral nerve pathways and fascia are not comprehensively represented.
+
+Additional organs are provided by the NIH 3D Human Reference Atlas (HRA), based on Visible Human reference data, and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/):
+- Heart, Male, NIH 3D accession 3DPX-021000: https://3d.nih.gov/entries/3DPX-021000
+- Lung, Male, NIH 3D accession 3DPX-021008: https://3d.nih.gov/entries/3DPX-021008
+- Liver, Male, NIH 3D accession 3DPX-021007: https://3d.nih.gov/entries/3DPX-021007
+The HRA lung model excludes the larynx, trachea and main bronchi. Model scope varies by source. HRA meshes are translated into the BodyParts3D scene using matching aortic valve/ascending aorta, lung hilum/pulmonary artery and porta hepatis/portal vein landmarks; no rotation or scale change is applied. Educational reference only; not validated for clinical diagnosis, treatment, or procedural planning.
